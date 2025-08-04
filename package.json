@@ -19,7 +19,8 @@
     "validate": "tsc --noEmit",
     "health-check": "node -e \"console.log('Server health check: OK')\"",
     "audit": "npm audit --audit-level moderate",
-    "security-check": "npm audit --audit-level high"
+    "security-check": "npm audit --audit-level high",
+    "prepare": "npm run build"
   },
   "keywords": [
     "mcp",
